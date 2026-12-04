@@ -2,8 +2,7 @@
 
 The Module 8 task is to take the Module 7 three-tier architecture and rebuild it
 **entirely as code**, with no console clicks and no manually created resources.
-The React + Spring Boot application from Module 7 is redeployed unchanged on the
-new stack (its header therefore still reads “Module 7 Assignment”).
+The same React + Spring Boot application is redeployed on the new stack.
 
 The result is a production-style three-tier AWS environment:
 one VPC across two Availability Zones, public/private application/private

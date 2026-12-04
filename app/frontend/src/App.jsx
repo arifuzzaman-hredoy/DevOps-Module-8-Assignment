@@ -8,7 +8,7 @@ export default function App() {
       <header className="topbar">
         <Link to="/" className="brand">
           <span>
-            <strong>Module 7 Assignment</strong>
+            <strong>Module 8 Assignment</strong>
             <small>React · Spring Boot · PostgreSQL</small>
           </span>
         </Link>
