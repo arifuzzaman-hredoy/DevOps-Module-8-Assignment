@@ -1,0 +1,28 @@
+# Production environment values. Copy to envs/production.tfvars (git-ignored).
+aws_region         = "ap-southeast-2"
+project_name       = "devops-m7"
+environment        = "prod"
+owner              = "arifuzzaman-hredoy"
+
+vpc_cidr           = "10.20.0.0/16"
+availability_zones = ["ap-southeast-2a", "ap-southeast-2b"]
+
+public_subnet_cidrs = ["10.20.0.0/24", "10.20.1.0/24"]
+app_subnet_cidrs    = ["10.20.10.0/24", "10.20.11.0/24"]
+db_subnet_cidrs     = ["10.20.20.0/24", "10.20.21.0/24"]
+
+# Replace with YOUR public IP before applying.
+ssh_ingress_cidr = "203.0.113.10/32"
+
+app_port           = 80
+db_port            = 5432
+instance_type      = "t3.micro"
+bastion_instance_type = "t3.micro"
+asg_min_size       = 2
+asg_desired_capacity = 2
+asg_max_size       = 4
+db_instance_class  = "db.t3.micro"
+db_multi_az        = false
+
+# Set to an ACM certificate ARN to enable HTTPS and an HTTP->HTTPS redirect.
+certificate_arn    = ""

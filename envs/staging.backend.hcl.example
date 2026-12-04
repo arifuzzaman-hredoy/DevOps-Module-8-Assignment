@@ -1,0 +1,10 @@
+# Staging reuses exactly the same Terraform code and modules, with its own
+# state key, CIDR range, sizing and environment tag.
+# Copy to envs/staging.backend.hcl and run:
+#   terraform init -backend-config=envs/staging.backend.hcl
+bucket         = "YOUR_STATE_BUCKET_NAME"
+key            = "devops-m7/staging/terraform.tfstate"
+region         = "ap-southeast-2"
+dynamodb_table = "YOUR_LOCK_TABLE_NAME"
+encrypt        = true
+use_lockfile   = true

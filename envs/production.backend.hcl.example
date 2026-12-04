@@ -1,0 +1,10 @@
+# Production backend configuration.
+# Copy to envs/production.backend.hcl and replace the values from:
+#   cd bootstrap && terraform output backend_config
+#   terraform init -backend-config=envs/production.backend.hcl
+bucket         = "YOUR_STATE_BUCKET_NAME"
+key            = "devops-m7/prod/terraform.tfstate"
+region         = "ap-southeast-2"
+dynamodb_table = "YOUR_LOCK_TABLE_NAME"
+encrypt        = true
+use_lockfile   = true

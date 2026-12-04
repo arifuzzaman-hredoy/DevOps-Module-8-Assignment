@@ -1,0 +1,53 @@
+# Local Terraform state and caches
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.bak
+crash.log
+crash.*.log
+tfplan
+tfplan-*
+*.tfplan
+
+# Variable files that may contain real values or secrets
+*.auto.tfvars
+terraform.tfvars
+!terraform.tfvars.example
+envs/*.tfvars
+!envs/*.tfvars.example
+
+# Generated / secret material
+keys/
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.secret
+*.secrets
+.env
+.env.*
+
+# Backend override files generated per account
+backend.hcl
+*.backend.hcl
+!backend.hcl.example
+
+# Build tooling and application build output
+.tools/
+node_modules/
+app/frontend/dist/
+app/backend/target/
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Screenshot working files
+screenshots/_raw/
